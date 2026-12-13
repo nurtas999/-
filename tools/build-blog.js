@@ -127,7 +127,7 @@ ${body}
 }
 
 function build() {
-  const posts = fs.readdirSync(SRC).filter((f) => f.endsWith('.md')).map((f) => parse(path.join(SRC, f)))
+  const posts = fs.readdirSync(SRC).filter((f) => /^\d{4}-\d{2}-\d{2}-.+\.md$/.test(f)).map((f) => parse(path.join(SRC, f)))
     .sort((a, b) => b.date.localeCompare(a.date) || (b.order || 0) - (a.order || 0) || a.title.localeCompare(b.title, 'ru'));
   fs.mkdirSync(OUT, { recursive: true });
   // Remove stale generated post pages (keep assets)

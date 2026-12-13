@@ -26,3 +26,7 @@ Settings → Pages → Source: Deploy from a branch → `main` / `(root)`.
 - Фотографии цеха (фото изделий уже в слайдере, папка img/workwear)
 - Действующие сертификаты: в реестре все СТ-KZ уже с истёкшим сроком
 - Email и фактический адрес цеха, если он отличается от юридического
+
+## Блог
+
+Статьи пишутся в Markdown в `content/blog/` (имя файла `ГГГГ-ММ-ДД-slug.md`). Страницы `blog/*.html` и `blog/rss.xml` собираются командой `node tools/build-blog.js` без зависимостей. Подробно: [content/blog/HOW-TO-PUBLISH.md](content/blog/HOW-TO-PUBLISH.md).
