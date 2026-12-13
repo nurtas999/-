@@ -1,0 +1,76 @@
+/* Blog: light reading surface under the site header */
+.blog-body { background: var(--light); }
+
+.blog-head { background: var(--graphite); color: var(--white); padding: clamp(2.5rem, 6vw, 4.5rem) 0 2rem; }
+.blog-head h1 { font-size: clamp(2rem, 5vw, 3.4rem); }
+.blog-head .lead { max-width: 62ch; margin-top: 1rem; color: var(--text-dim); }
+
+.chips { display: flex; flex-wrap: wrap; gap: .6rem; margin-top: 2rem; }
+.chip { font: 500 .9rem var(--body); color: var(--white); background: transparent; border: 1px solid var(--line-dark); border-radius: 999px; padding: .5rem 1rem; cursor: pointer; }
+.chip span { color: var(--text-dim); margin-left: .25rem; }
+.chip:hover { border-color: var(--white); }
+.chip.is-on { background: var(--red); border-color: var(--red); }
+.chip.is-on span { color: rgba(255,255,255,.75); }
+.chip:focus-visible { outline: 2px solid var(--white); outline-offset: 2px; }
+
+.blog-list { padding: 1rem 0 4rem; }
+.posts { list-style: none; }
+.post-row { border-bottom: 1px solid var(--line-light); }
+.post-row[hidden] { display: none; }
+.post-row a { display: grid; grid-template-columns: 13rem 1fr; column-gap: 2.5rem; padding: 1.8rem 0; text-decoration: none; }
+.post-row .post-meta { grid-row: span 2; }
+.post-row h2 { font-size: clamp(1.05rem, 1.8vw, 1.35rem); letter-spacing: .02em; transition: color .2s; }
+.post-row p { margin-top: .6rem; max-width: 70ch; color: #4A535C; }
+.post-row a:hover h2, .post-row a:focus-visible h2 { color: var(--red); }
+
+.post-meta { display: flex; flex-direction: column; gap: .4rem; font-size: .85rem; color: #6B747D; }
+.rubric { font-weight: 600; font-size: .8rem; }
+.rubric-innovations { color: #1D6FA3; }
+.rubric-incidents { color: var(--red); }
+.rubric-news { color: #2E7D4F; }
+
+/* Article */
+.article-head { background: var(--graphite); color: var(--white); padding: 2rem 0 2.8rem; }
+.article-head .post-meta { flex-direction: row; gap: 1rem; color: var(--text-dim); margin-top: 1.6rem; }
+.article-head .rubric-innovations { color: #7CC0EA; }
+.article-head .rubric-news { color: #7FD3A1; }
+.article-head .rubric-incidents { color: #FF6A72; }
+.article-head h1 { max-width: 24ch; margin-top: .8rem; font-size: clamp(1.6rem, 3.6vw, 2.6rem); }
+.article-head .lead { max-width: 62ch; margin-top: 1rem; color: var(--text-dim); font-size: 1.08rem; }
+.back { font-size: .9rem; color: var(--text-dim); text-decoration: none; }
+.back:hover { color: var(--white); }
+
+.article-body { padding-top: 2.5rem; padding-bottom: 3rem; }
+.prose { max-width: 68ch; font-size: 1.06rem; line-height: 1.7; }
+.prose > * + * { margin-top: 1.1rem; }
+.prose h2 { margin-top: 2.4rem; font-size: 1.2rem; letter-spacing: .03em; }
+.prose h3 { margin-top: 1.8rem; font-size: 1rem; }
+.prose ul, .prose ol { padding-left: 1.3rem; }
+.prose li + li { margin-top: .4rem; }
+.prose a { color: var(--red-dark); }
+.prose blockquote { margin: 1.6rem 0; padding-left: 1.2rem; border-left: 3px solid var(--red); font-style: italic; }
+
+.sources { max-width: 68ch; margin-top: 2.6rem; padding-top: 1.4rem; border-top: 1px solid var(--line-light); font-size: .9rem; }
+.sources h2 { font-size: .9rem; }
+.sources ol { margin-top: .8rem; padding-left: 1.3rem; }
+.sources li + li { margin-top: .35rem; }
+.sources a { color: #3D4650; word-break: break-word; }
+
+.article-cta { max-width: 68ch; display: flex; flex-wrap: wrap; align-items: center; gap: 1rem 1.6rem; margin-top: 2.6rem; padding: 1.4rem 1.6rem; background: var(--white); border-left: 4px solid var(--red); }
+.article-cta p { flex: 1 1 28ch; }
+
+.related { padding-bottom: 4rem; }
+.related h2 { font-size: 1rem; }
+.related ul { list-style: none; padding: 0; margin-top: 1rem; }
+.related a { display: block; padding: .9rem 0; border-top: 1px solid var(--line-light); text-decoration: none; }
+.related a:hover { color: var(--red); }
+.related time { display: block; font-size: .8rem; color: #6B747D; }
+
+.blog-footer { background: var(--graphite-deep); color: var(--text-dim); padding: 2rem 0; font-size: .9rem; }
+.blog-footer .wrap { display: flex; flex-wrap: wrap; justify-content: space-between; gap: .6rem 2rem; }
+.blog-footer a { color: var(--white); }
+
+@media (max-width: 760px) {
+  .post-row a { grid-template-columns: 1fr; }
+  .post-row .post-meta { flex-direction: row; gap: 1rem; margin-bottom: .5rem; }
+}
