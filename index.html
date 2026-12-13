@@ -6,245 +6,254 @@
   <title>ТОО «Asyl Oimaq» — производство спецодежды в Актау | TEQFORMA</title>
   <meta name="description" content="Швейное производство ТОО «Asyl Oimaq» (бренд TEQFORMA): огнестойкая спецодежда для нефтяников, костюмы сварщика, сигнальные жилеты, зимние комплекты. Пошив партий под заказ, доставка по Казахстану.">
   <meta property="og:title" content="ТОО «Asyl Oimaq» — производство спецодежды">
-  <meta property="og:description" content="Шьём спецодежду любой сложности: арамид, Proban, антистатика, СВМ-лента. Актау, Алматы, Атырау.">
+  <meta property="og:description" content="Спецодежда для защиты от производственных рисков: арамид, Proban, антистатика, СВМ-лента. Актау, Алматы, Атырау.">
   <meta property="og:type" content="website">
   <link rel="icon" href="favicon.svg" type="image/svg+xml">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Golos+Text:wght@400;500;600&family=IBM+Plex+Sans+Condensed:wght@500;600;700&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@300;400;500;600&family=Unbounded:wght@300;400;500&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="styles.css">
 </head>
 <body>
   <a class="skip" href="#main">Перейти к содержанию</a>
 
+  <div class="topbar" id="topbar">
+    <div class="wrap topbar-row">
+      <span class="topbar-icons" aria-hidden="true">
+        <svg viewBox="0 0 24 24"><rect x="3" y="6" width="18" height="12" rx="1.5" fill="none" stroke="currentColor" stroke-width="1.5"/><path d="M3.5 7 L12 13 L20.5 7" fill="none" stroke="currentColor" stroke-width="1.5"/></svg>
+        <i></i>
+        <svg viewBox="0 0 24 24"><path d="M7 3.5 L10 7.5 L8.3 9.6 Q9.6 12.9 14.4 15.7 L16.5 14 L20.5 17 L18.6 20 Q10 19.4 4 6.4 Z" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round"/></svg>
+      </span>
+      <p>Оставьте заявку отделу продаж или задайте вопрос о продукции</p>
+      <a class="topbar-link" href="#order">Заполнить форму <svg class="arrow" viewBox="0 0 30 14" aria-hidden="true"><path d="M0 7 H27 M21 1 L28 7 L21 13" fill="none" stroke="currentColor" stroke-width="1.6"/><path d="M0 3 V11" stroke="currentColor" stroke-width="1.6"/></svg></a>
+      <button class="topbar-close" type="button" aria-label="Скрыть полосу с заявкой">
+        <svg viewBox="0 0 20 20"><path d="M4 4 L16 16 M16 4 L4 16" stroke="currentColor" stroke-width="1.8"/></svg>
+      </button>
+    </div>
+  </div>
+
   <header class="site-header">
     <div class="wrap header-row">
       <a class="brand" href="#top" aria-label="Asyl Oimaq, на главную">
-        <svg class="brand-mark" viewBox="0 0 40 40" aria-hidden="true">
-          <path d="M9 34 L11 14 Q12 5 20 5 Q28 5 29 14 L31 34 Z" fill="#142B4C"/>
-          <rect x="7" y="32" width="26" height="4" rx="1" fill="#FF6B1A"/>
-          <g fill="#C9CED6">
-            <circle cx="16" cy="13" r="1.4"/><circle cx="20" cy="11" r="1.4"/><circle cx="24" cy="13" r="1.4"/>
-            <circle cx="15" cy="18" r="1.4"/><circle cx="20" cy="17" r="1.4"/><circle cx="25" cy="18" r="1.4"/>
-            <circle cx="14" cy="23" r="1.4"/><circle cx="20" cy="23" r="1.4"/><circle cx="26" cy="23" r="1.4"/>
-            <circle cx="14" cy="28" r="1.4"/><circle cx="20" cy="28" r="1.4"/><circle cx="26" cy="28" r="1.4"/>
-          </g>
-        </svg>
-        <span class="brand-text">
-          <span class="brand-name">Asyl Oimaq</span>
-          <span class="brand-sub">спецодежда TEQFORMA</span>
+        <span class="brand-plate">
+          <svg viewBox="0 0 40 40" aria-hidden="true">
+            <path d="M9 34 L11 14 Q12 5 20 5 Q28 5 29 14 L31 34 Z" fill="none" stroke="#fff" stroke-width="2.2"/>
+            <path d="M7 34 H33" stroke="#fff" stroke-width="2.2"/>
+            <g fill="#fff"><circle cx="16" cy="14" r="1.5"/><circle cx="20" cy="12" r="1.5"/><circle cx="24" cy="14" r="1.5"/><circle cx="15" cy="20" r="1.5"/><circle cx="20" cy="19" r="1.5"/><circle cx="25" cy="20" r="1.5"/><circle cx="14" cy="26" r="1.5"/><circle cx="20" cy="26" r="1.5"/><circle cx="26" cy="26" r="1.5"/></g>
+          </svg>
+          <span>Asyl Oimaq</span>
         </span>
+        <span class="brand-sub">TEQFORMA</span>
       </a>
       <nav class="nav" aria-label="Основная навигация">
-        <button class="nav-toggle" aria-expanded="false" aria-controls="nav-list">Меню</button>
+        <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="nav-list">
+          <span></span><span></span><span></span><b class="sr">Меню</b>
+        </button>
         <ul id="nav-list">
-          <li><a href="#range">Продукция</a></li>
+          <li><a href="#company">Компания</a></li>
+          <li><a href="#catalog">Каталог</a></li>
           <li><a href="#fabrics">Ткани</a></li>
-          <li><a href="#process">Как заказать</a></li>
           <li><a href="#docs">Сертификаты</a></li>
           <li><a href="#contacts">Контакты</a></li>
         </ul>
       </nav>
-      <a class="btn btn-small" href="https://wa.me/77015245693" target="_blank" rel="noopener">WhatsApp</a>
+      <a class="header-phone" href="tel:+77015245693">+7 701 524 56 93</a>
     </div>
   </header>
 
   <main id="main">
-    <section class="hero" id="top">
-      <div class="wrap hero-grid">
-        <div class="hero-copy">
-          <h1>Шьём спецодежду для тех, кто работает на промысле, у печи и на морозе</h1>
-          <p class="lead">ТОО «Asyl Oimaq» — швейное производство из Актау. С 2020 года отшиваем огнестойкие костюмы для нефтяников, одежду сварщиков, сигнальные жилеты и зимние комплекты партиями под заказ предприятий.</p>
-          <div class="hero-actions">
-            <a class="btn" href="#order">Рассчитать заказ</a>
-            <a class="btn btn-ghost" href="tel:+77015245693">+7 701 524 56 93</a>
-          </div>
-        </div>
-
-        <figure class="flat" aria-labelledby="flat-cap">
-          <svg viewBox="0 0 560 540" role="img" aria-label="Технический эскиз огнестойкого комбинезона с выносками: арамидная ткань, светоотражающая лента, антистатическая нить, логотип термопечатью">
-            <defs>
-              <clipPath id="suit">
-                <path id="suit-path" d="M200 40 L260 40 L270 55 L320 70 L360 150 L375 255 L340 262 L320 170 L315 290 L322 500 L252 500 L233 300 L227 300 L208 500 L138 500 L145 290 L140 170 L120 262 L85 255 L100 150 L140 70 L190 55 Z"/>
-              </clipPath>
-              <pattern id="grid" width="20" height="20" patternUnits="userSpaceOnUse">
-                <path d="M20 0 L0 0 0 20" fill="none" stroke="#D5DBE3" stroke-width="1"/>
-              </pattern>
-            </defs>
-            <rect width="560" height="540" fill="url(#grid)"/>
-            <g transform="translate(50 0)">
-            <use href="#suit-path" fill="#142B4C"/>
-            <g clip-path="url(#suit)">
-              <g class="tape">
-                <rect x="0" y="146" width="460" height="18" fill="#C9CED6"/>
-                <rect x="0" y="146" width="460" height="4" fill="#FF6B1A"/>
-                <rect x="0" y="160" width="460" height="4" fill="#FF6B1A"/>
-                <rect x="0" y="222" width="460" height="18" fill="#C9CED6"/>
-                <rect x="0" y="222" width="460" height="4" fill="#FF6B1A"/>
-                <rect x="0" y="236" width="460" height="4" fill="#FF6B1A"/>
-                <rect x="0" y="420" width="460" height="18" fill="#C9CED6"/>
-                <rect x="0" y="420" width="460" height="4" fill="#FF6B1A"/>
-                <rect x="0" y="434" width="460" height="4" fill="#FF6B1A"/>
-              </g>
-            </g>
-            <g fill="none" stroke="#8FA3BF" stroke-width="1.4" stroke-dasharray="4 3">
-              <path d="M190 55 L230 86 L270 55"/>
-              <path d="M230 86 L230 300"/>
-              <rect x="160" y="96" width="46" height="38" rx="2"/>
-              <rect x="254" y="96" width="46" height="38" rx="2"/>
-              <path d="M146 262 L314 262"/>
-              <rect x="160" y="320" width="36" height="44" rx="2"/>
-            </g>
-            <rect x="262" y="104" width="30" height="12" fill="#FF6B1A" opacity=".9"/>
-            <g class="callouts" font-family="Golos Text, sans-serif" font-size="13" fill="#142B4C">
-              <g><circle cx="178" cy="200" r="4" fill="#FF6B1A"/><path d="M178 200 L60 200 L40 180" stroke="#142B4C" fill="none"/><text x="-42" y="172">Арамид, антидуга</text></g>
-              <g><circle cx="360" cy="231" r="4" fill="#FF6B1A"/><path d="M360 231 L410 231 L420 210" stroke="#142B4C" fill="none"/><text x="502" y="202" text-anchor="end">СВМ-лента</text></g>
-              <g><circle cx="277" cy="110" r="4" fill="#142B4C" stroke="#fff"/><path d="M277 110 L380 40" stroke="#142B4C" fill="none"/><text x="502" y="32" text-anchor="end">Логотип термопечатью</text></g>
-              <g><circle cx="285" cy="360" r="4" fill="#FF6B1A"/><path d="M285 360 L380 360 L400 380" stroke="#142B4C" fill="none"/><text x="502" y="398" text-anchor="end">Антистатическая нить</text></g>
-            </g>
-            </g>
-          </svg>
-          <figcaption id="flat-cap">Комбинезон «Нефтяник»: огнеупорная пропитка, защита по ГОСТ 12.4.310-2020</figcaption>
-        </figure>
+    <!-- Risk slider -->
+    <section class="hero" id="top" aria-labelledby="hero-title">
+      <div class="wrap">
+        <h1 id="hero-title">Спецодежда для защиты<br>от производственных рисков</h1>
       </div>
 
-      <div class="reflect" role="list" aria-label="Коротко о компании">
-        <div class="wrap reflect-row">
-          <p role="listitem"><strong>Свой цех</strong> в промзоне Актау</p>
-          <p role="listitem"><strong>С 2020 года</strong> на рынке</p>
-          <p role="listitem"><strong>СТ-KZ</strong> казахстанское происхождение</p>
-          <p role="listitem"><strong>По всему Казахстану</strong> доставка</p>
+      <div class="risks" data-slider>
+        <button class="round-btn risks-prev" type="button" aria-label="Предыдущий вид защиты">
+          <svg viewBox="0 0 30 14"><path d="M30 7 H3 M9 1 L2 7 L9 13" fill="none" stroke="currentColor" stroke-width="1.6"/><path d="M30 3 V11" stroke="currentColor" stroke-width="1.6"/></svg>
+        </button>
+        <div class="risks-viewport">
+          <ul class="risks-track">
+            <li class="risk" data-fig='{"suit":"#1D3A6B","yoke":"#D91420","tape":true,"helmet":"#D91420","shield":true}'>
+              <h2>Электрическая дуга</h2>
+              <p>Огнестойкие костюмы из арамида с защитой от дуги, комбинезоны, балаклавы и термобельё.</p>
+              <a class="btn" href="#cat-fr">Подробнее</a>
+            </li>
+            <li class="risk" data-fig='{"suit":"#BFAE93","yoke":"#7A6A52","helmet":"#2A2F35","welder":true}'>
+              <h2>Сварочные работы</h2>
+              <p>Костюмы «Сварщик» из полульняной парусины, летние и зимние, брезентовые фартуки.</p>
+              <a class="btn" href="#cat-weld">Подробнее</a>
+            </li>
+            <li class="risk" data-fig='{"suit":"#22324A","yoke":"#22324A","tape":true,"helmet":"#F2F2F2","overall":true}'>
+              <h2>Контакт с нефтепродуктами</h2>
+              <p>Комплекты «Нефтяник» по ГОСТ 12.4.310-2020 с огнеупорной пропиткой, Proban.</p>
+              <a class="btn" href="#cat-fr">Подробнее</a>
+            </li>
+            <li class="risk" data-fig='{"suit":"#2B3440","yoke":"#2B3440","vest":"#F25C05","tape":true,"helmet":"#F2C200"}'>
+              <h2>Плохая видимость</h2>
+              <p>Сигнальные жилеты из флуоресцентной ткани со световозвращающими полосами, 2-й класс.</p>
+              <a class="btn" href="#cat-signal">Подробнее</a>
+            </li>
+            <li class="risk" data-fig='{"suit":"#4A5561","yoke":"#2B3440","tape":true,"helmet":"#F2F2F2","winter":true}'>
+              <h2>Пониженные температуры</h2>
+              <p>Утеплённые комплекты «тройка», куртки с полукомбинезоном, меховые жакеты, подшлемники.</p>
+              <a class="btn" href="#cat-work">Подробнее</a>
+            </li>
+            <li class="risk" data-fig='{"suit":"#2F5D8C","yoke":"#1E2A36","helmet":"#F2F2F2"}'>
+              <h2>Общие загрязнения</h2>
+              <p>Рабочие костюмы и комбинезоны, костюм ОПЗ, защита от кислот, одежда для ИТР.</p>
+              <a class="btn" href="#cat-work">Подробнее</a>
+            </li>
+          </ul>
         </div>
+        <button class="round-btn risks-next" type="button" aria-label="Следующий вид защиты">
+          <svg viewBox="0 0 30 14"><path d="M0 7 H27 M21 1 L28 7 L21 13" fill="none" stroke="currentColor" stroke-width="1.6"/><path d="M0 3 V11" stroke="currentColor" stroke-width="1.6"/></svg>
+        </button>
+        <div class="risk-info wrap" aria-live="polite"></div>
       </div>
     </section>
 
-    <section class="section" id="range">
+    <!-- Short info mosaic -->
+    <section class="tiles" id="company" aria-label="О компании">
+      <article class="tile tile-lead">
+        <h2>Своё производство в Актау</h2>
+        <p>ТОО «Asyl Oimaq» с 2020 года шьёт спецодежду для нефтегазовых, промышленных и строительных предприятий Казахстана. Цех находится в промышленной зоне Актау, партии отшиваем под заказ.</p>
+        <a class="more" href="#process">Как заказать <svg class="arrow" viewBox="0 0 30 14" aria-hidden="true"><path d="M0 7 H27 M21 1 L28 7 L21 13" fill="none" stroke="currentColor" stroke-width="1.6"/><path d="M0 3 V11" stroke="currentColor" stroke-width="1.6"/></svg></a>
+      </article>
+      <article class="tile tile-red">
+        <h2>Сделано в Казахстане</h2>
+        <p>Происхождение продукции подтверждено сертификатами СТ-KZ — это преимущество в закупках.</p>
+        <a class="more" href="#docs">Сертификаты <svg class="arrow" viewBox="0 0 30 14" aria-hidden="true"><path d="M0 7 H27 M21 1 L28 7 L21 13" fill="none" stroke="currentColor" stroke-width="1.6"/><path d="M0 3 V11" stroke="currentColor" stroke-width="1.6"/></svg></a>
+      </article>
+      <article class="tile">
+        <h2>Ткани с сертификатами EN</h2>
+        <p>Арамид, Proban, антистатика, парусина. Изделия соответствуют ТР ТС.</p>
+        <a class="more" href="#fabrics">Ткани <svg class="arrow" viewBox="0 0 30 14" aria-hidden="true"><path d="M0 7 H27 M21 1 L28 7 L21 13" fill="none" stroke="currentColor" stroke-width="1.6"/><path d="M0 3 V11" stroke="currentColor" stroke-width="1.6"/></svg></a>
+      </article>
+      <article class="tile tile-spark">
+        <h2>Одежда в цветах вашей компании</h2>
+        <p>Логотип термопечатью или нашивкой, СВМ-лента, нужный цвет и крой.</p>
+        <a class="more" href="#order">Обсудить заказ <svg class="arrow" viewBox="0 0 30 14" aria-hidden="true"><path d="M0 7 H27 M21 1 L28 7 L21 13" fill="none" stroke="currentColor" stroke-width="1.6"/><path d="M0 3 V11" stroke="currentColor" stroke-width="1.6"/></svg></a>
+      </article>
+      <article class="tile">
+        <h2>Доставка по Казахстану</h2>
+        <p>Актау, Атырау, Алматы и другие города: отправляем партию с документами.</p>
+        <a class="more" href="#contacts">Контакты <svg class="arrow" viewBox="0 0 30 14" aria-hidden="true"><path d="M0 7 H27 M21 1 L28 7 L21 13" fill="none" stroke="currentColor" stroke-width="1.6"/><path d="M0 3 V11" stroke="currentColor" stroke-width="1.6"/></svg></a>
+      </article>
+    </section>
+
+    <!-- Catalog -->
+    <section class="section section-light" id="catalog">
       <div class="wrap">
         <div class="section-head">
-          <h2>Что мы шьём</h2>
+          <h2>Каталог</h2>
           <p>Позиции из наших сертификатов СТ-KZ. Модели дорабатываем под требования заказчика: цвет, ткань, логотип, класс защиты.</p>
         </div>
 
-        <div class="spec">
-          <article class="spec-group">
-            <header>
-              <h3>Огнестойкая одежда для нефтегаза</h3>
-              <p class="gost">ГОСТ 12.4.310-2020</p>
-            </header>
+        <div class="catalog">
+          <article class="cat" id="cat-fr">
+            <h3>Огнестойкая одежда для нефтегаза</h3>
+            <p class="gost">ГОСТ 12.4.310-2020</p>
             <ul>
               <li>Комплект «Нефтяник» летний: куртка и брюки или комбинезон, арамид с защитой от электрической дуги</li>
               <li>Комплект «Нефтяник» зимний: верхняя куртка, внутренняя куртка, брюки</li>
               <li>Костюмы и комбинезоны из хлопка с огнестойкой пропиткой Proban, летние и зимние</li>
-              <li>Флисовая и ветрозащитная куртки, демисезонный комбинезон, термобельё — огнестойкие</li>
+              <li>Флисовая и ветрозащитная куртки, демисезонный комбинезон, термобельё</li>
               <li>Халат для посетителя из арамида</li>
             </ul>
           </article>
-
-          <article class="spec-group">
-            <header>
-              <h3>Одежда сварщика</h3>
-              <p class="gost">защита от искр и брызг металла</p>
-            </header>
+          <article class="cat" id="cat-weld">
+            <h3>Одежда сварщика</h3>
+            <p class="gost">Защита от искр и брызг металла</p>
             <ul>
               <li>Костюм «Сварщик» летний: куртка и брюки из полульняной парусины</li>
               <li>Костюм «Сварщик» зимний, для II и III климатических поясов</li>
               <li>Фартук брезентовый</li>
             </ul>
           </article>
-
-          <article class="spec-group">
-            <header>
-              <h3>Сигнальная одежда</h3>
-              <p class="gost">2-й класс защиты</p>
-            </header>
+          <article class="cat" id="cat-signal">
+            <h3>Сигнальная одежда</h3>
+            <p class="gost">2-й класс защиты</p>
             <ul>
               <li>Жилеты из флуоресцентной ткани со световозвращающими полосами</li>
               <li>Сигнальный огнестойкий жилет</li>
               <li>Утеплённые жилеты с нанесением логотипа</li>
             </ul>
           </article>
-
-          <article class="spec-group">
-            <header>
-              <h3>Рабочие костюмы и зимние комплекты</h3>
-              <p class="gost">от общих загрязнений и холода</p>
-            </header>
+          <article class="cat" id="cat-work">
+            <h3>Рабочие костюмы и зимние комплекты</h3>
+            <p class="gost">От общих загрязнений и холода</p>
             <ul>
               <li>Костюм летний: куртка и брюки; костюм ОПЗ</li>
               <li>Зимний комплект: куртка с полукомбинезоном или брюками, утеплённая «тройка»</li>
-              <li>Комбинезоны летние и зимние</li>
-              <li>Костюм для защиты от кислот</li>
+              <li>Комбинезоны летние и зимние, костюм для защиты от кислот</li>
               <li>Жакет меховой, жилет для защиты от пониженных температур</li>
             </ul>
           </article>
-
-          <article class="spec-group">
-            <header>
-              <h3>ИТР, лаборатория, производство</h3>
-              <p class="gost">повседневная форма</p>
-            </header>
+          <article class="cat">
+            <h3>ИТР, лаборатория, производство</h3>
+            <p class="gost">Повседневная форма</p>
             <ul>
               <li>Костюм для инженерно-технических работников</li>
-              <li>Костюм лаборанта</li>
-              <li>Халат хлопчатобумажный, рубашка мужская</li>
+              <li>Костюм лаборанта, халат хлопчатобумажный, рубашка мужская</li>
               <li>Фартук и косынка для химического производства</li>
             </ul>
           </article>
-
-          <article class="spec-group">
-            <header>
-              <h3>Головные уборы и бельё</h3>
-              <p class="gost">ГОСТ 32118-2013</p>
-            </header>
+          <article class="cat">
+            <h3>Головные уборы и бельё</h3>
+            <p class="gost">ГОСТ 32118-2013</p>
             <ul>
               <li>Подшлемники летние, зимние и огнеупорные</li>
               <li>Маска-балаклава огнеупорная, летняя и зимняя</li>
               <li>Шапка зимняя, бейсболка летняя</li>
-              <li>Нательное бельё х/б, мужское и женское; огнестойкий комплект «фуфайка и кальсоны»</li>
+              <li>Нательное бельё х/б; огнестойкий комплект «фуфайка и кальсоны»</li>
             </ul>
           </article>
         </div>
       </div>
     </section>
 
+    <!-- Fabrics -->
     <section class="section section-dark" id="fabrics">
-      <div class="wrap fabrics">
+      <div class="wrap">
         <div class="section-head">
-          <h2>Ткани и фурнитура</h2>
-          <p>Ткани подбираем под условия работы. На ткани есть сертификаты EN, на готовые изделия — ТР ТС.</p>
+          <h2>Ткани и технологии</h2>
+          <p>Ткань подбираем под условия работы. На ткани есть сертификаты EN, на готовые изделия — ТР ТС.</p>
         </div>
         <dl class="fabric-list">
-          <div><dt>Арамид</dt><dd>Не горит и не плавится, держит электрическую дугу. Для работы с нефтью, газом и электроустановками.</dd></div>
-          <div><dt>Хлопок с пропиткой Proban</dt><dd>Огнестойкость сохраняется после стирок, ткань дышит. Летние и зимние комплекты.</dd></div>
-          <div><dt>Ткань с антистатической нитью</dt><dd>Снимает статический заряд там, где искра опасна: АЗС, резервуары, химия.</dd></div>
-          <div><dt>Полульняная парусина и брезент</dt><dd>Плотная ткань для сварщиков: выдерживает искры и брызги металла.</dd></div>
-          <div><dt>Смесовые ткани типа «Лидер»</dt><dd>Износостойкие костюмы для стройки и цеха, жилеты с термопечатью.</dd></div>
-          <div><dt>Флуоресцентные ткани и СВМ-лента</dt><dd>Сигнальные жилеты и полосы повышенной видимости на любой модели.</dd></div>
+          <div><dt>Арамид</dt><dd>Не горит и не плавится, держит электрическую дугу. Для нефти, газа и электроустановок.</dd></div>
+          <div><dt>Proban</dt><dd>Хлопок с огнестойкой пропиткой: защита сохраняется после стирок, ткань дышит.</dd></div>
+          <div><dt>Антистатика</dt><dd>Ткань с антистатической нитью снимает заряд там, где искра опасна.</dd></div>
+          <div><dt>Парусина и брезент</dt><dd>Плотная ткань для сварщиков: выдерживает искры и брызги металла.</dd></div>
+          <div><dt>Смесовые ткани</dt><dd>Износостойкие костюмы для стройки и цеха, жилеты из ткани «Лидер».</dd></div>
+          <div><dt>СВМ и флуоресцент</dt><dd>Сигнальные жилеты и полосы повышенной видимости на любой модели.</dd></div>
         </dl>
       </div>
     </section>
 
-    <section class="section" id="process">
+    <!-- Process -->
+    <section class="section section-light" id="process">
       <div class="wrap">
         <div class="section-head">
           <h2>Как проходит заказ</h2>
-          <p>Работаем с предприятиями, подрядчиками и участниками госзакупок. Шьём оптовые партии точно в оговорённый срок.</p>
+          <p>Работаем с предприятиями, подрядчиками и участниками госзакупок. Оптовые партии шьём в оговорённый срок.</p>
         </div>
         <ol class="steps">
-          <li><h3>Заявка</h3><p>Присылаете техническое задание или фото нужной модели, количество и размеры.</p></li>
-          <li><h3>Расчёт и образец</h3><p>Подбираем ткань, считаем стоимость, шьём образец для утверждения.</p></li>
-          <li><h3>Пошив партии</h3><p>Отшиваем тираж в собственном цеху, контролируем каждое изделие.</p></li>
-          <li><h3>Брендирование</h3><p>Наносим логотип компании термопечатью или нашивкой, пришиваем СВМ-ленту.</p></li>
-          <li><h3>Отгрузка</h3><p>Передаём партию с документами и отправляем в любой город Казахстана.</p></li>
+          <li><h3>Заявка</h3><p>Присылаете техзадание или фото модели, количество и размеры.</p></li>
+          <li><h3>Расчёт и образец</h3><p>Подбираем ткань, считаем стоимость, шьём образец на утверждение.</p></li>
+          <li><h3>Пошив партии</h3><p>Отшиваем тираж в собственном цехе и проверяем каждое изделие.</p></li>
+          <li><h3>Брендирование</h3><p>Наносим логотип термопечатью или нашивкой, пришиваем СВМ-ленту.</p></li>
+          <li><h3>Отгрузка</h3><p>Передаём партию с документами в любой город Казахстана.</p></li>
         </ol>
       </div>
     </section>
 
-    <section class="section section-soft" id="docs">
-      <div class="wrap docs">
+    <!-- Certificates -->
+    <section class="section section-dark" id="docs">
+      <div class="wrap">
         <div class="section-head">
-          <h2>Сертификаты и документы</h2>
-          <p>Продукция проходила сертификацию происхождения СТ-KZ в Палате предпринимателей: это подтверждает, что одежда произведена в Казахстане, и даёт преимущество в закупках.</p>
+          <h2>Сертификаты</h2>
+          <p>Продукция проходила сертификацию происхождения СТ-KZ: это подтверждает, что одежда произведена в Казахстане.</p>
         </div>
         <table class="cert-table">
           <caption>Сертификаты СТ-KZ по реестру ks.gov.kz</caption>
@@ -261,10 +270,11 @@
       </div>
     </section>
 
-    <section class="section" id="order">
+    <!-- Order -->
+    <section class="section section-graphite" id="order">
       <div class="wrap order">
         <div class="section-head">
-          <h2>Рассчитать заказ</h2>
+          <h2>Оставить заявку</h2>
           <p>Заполните форму — откроется WhatsApp с готовым сообщением. Ответим в рабочее время и пришлём расчёт.</p>
         </div>
         <form class="order-form" id="order-form" novalidate>
@@ -303,18 +313,38 @@
   <footer class="site-footer" id="contacts">
     <div class="wrap footer-grid">
       <div>
+        <h2>Компания</h2>
+        <ul>
+          <li><a href="#company">О производстве</a></li>
+          <li><a href="#process">Как заказать</a></li>
+          <li><a href="#docs">Сертификаты</a></li>
+        </ul>
+      </div>
+      <div>
+        <h2>Каталог</h2>
+        <ul>
+          <li><a href="#cat-fr">Огнестойкая одежда</a></li>
+          <li><a href="#cat-weld">Одежда сварщика</a></li>
+          <li><a href="#cat-signal">Сигнальная одежда</a></li>
+          <li><a href="#cat-work">Рабочие и зимние костюмы</a></li>
+        </ul>
+      </div>
+      <div>
         <h2>Контакты</h2>
-        <p><a class="big-link" href="tel:+77015245693">+7 701 524 56 93</a></p>
-        <p><a href="https://wa.me/77015245693" target="_blank" rel="noopener">WhatsApp</a>,
-           <a href="https://www.instagram.com/teqforma_/" target="_blank" rel="noopener">Instagram @teqforma_</a>,
-           <a href="https://www.tiktok.com/@asyl.oimaq" target="_blank" rel="noopener">TikTok @asyl.oimaq</a></p>
-        <p>Работаем с Актау, Атырау, Алматы и другими городами Казахстана.</p>
+        <ul>
+          <li><a class="footer-phone" href="tel:+77015245693">+7 701 524 56 93</a></li>
+          <li><a href="https://wa.me/77015245693" target="_blank" rel="noopener">WhatsApp</a></li>
+          <li><a href="https://www.instagram.com/teqforma_/" target="_blank" rel="noopener">Instagram @teqforma_</a></li>
+          <li><a href="https://www.tiktok.com/@asyl.oimaq" target="_blank" rel="noopener">TikTok @asyl.oimaq</a></li>
+        </ul>
       </div>
       <div>
         <h2>Реквизиты</h2>
-        <p>ТОО «Asyl Oimaq»<br>«ASYL OIMAQ» ЖШС</p>
-        <p>БИН 200140011169<br>Плательщик НДС</p>
-        <p>130097, Мангистауская обл., г. Актау,<br>Промышленная зона 6, здание 37</p>
+        <ul class="plain">
+          <li>ТОО «Asyl Oimaq», «ASYL OIMAQ» ЖШС</li>
+          <li>БИН 200140011169, плательщик НДС</li>
+          <li>130097, Мангистауская обл., г. Актау, Промышленная зона 6, здание 37</li>
+        </ul>
       </div>
     </div>
     <div class="wrap footer-base">
