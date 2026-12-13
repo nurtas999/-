@@ -1,6 +1,6 @@
 # ТОО «Asyl Oimaq» — сайт швейного производства
 
-Одностраничный сайт производителя спецодежды ТОО «Asyl Oimaq» (бренд TEQFORMA), г. Актау.
+Одностраничный сайт производителя спецодежды ТОО «Asyl Oimaq», г. Актау.
 
 Без сборки и зависимостей: `index.html`, `styles.css`, `script.js`, `favicon.svg`.
 Форма заказа не требует сервера — она собирает сообщение и открывает WhatsApp на номер компании.
@@ -19,7 +19,7 @@ Settings → Pages → Source: Deploy from a branch → `main` / `(root)`.
 
 - Реестр юрлиц (БИН 200140011169, ОКЭД 14120, адрес): ba.prg.kz, adata.kz, data.egov.kz
 - Ассортимент и сертификаты СТ-KZ: ks.gov.kz (реестр сертификатов происхождения)
-- Контакты и бренд TEQFORMA: Instagram @teqforma_, TikTok @asyl.oimaq
+- Соцсети: TikTok @asyl.oimaq
 
 ## Что стоит дополнить
 

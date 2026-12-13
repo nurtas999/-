@@ -128,7 +128,7 @@ window.addEventListener('resize', layout);
 go(active);
 
 // ---------- Order form: build a WhatsApp message ----------
-const WHATSAPP = '77015245693';
+const WHATSAPP = '77019919799';
 const form = document.getElementById('order-form');
 const error = document.getElementById('form-error');
 
